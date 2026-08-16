@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const mapSubsegmenFilter = document.getElementById('map-subsegmen-filter');
     const mapContainer = document.getElementById('map-container');
 
-    const API_URL = 'http://localhost:3000/api/reports';
+    const API_URL = '/api/reports';
 
     // Colors mapping (matching CSS variables)
     const statusColors = {
